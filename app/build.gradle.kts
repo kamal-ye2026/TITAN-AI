@@ -6,14 +6,14 @@ plugins {
 
 android {
     namespace = "com.titanai.app"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.titanai.app"
         minSdk = 23
         targetSdk = 33
-        versionCode = 3
-        versionName = "1.0.2"
+        versionCode = 4
+        versionName = "1.0.3"
     }
 
     signingConfigs {
